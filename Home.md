@@ -12,3 +12,7 @@ f-id | Summary
 5  | The user can store and see information for external payments.
 6  | The user can define banking accounts. These accounts are connected to every transactions made by the users.
 7  | A transaction page lists all monthly transaction. The user can either add a transaction or check a transaction that he executed from the list.
+
+## Non-Functional Requirements
+
+## Implementation
